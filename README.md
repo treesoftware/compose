@@ -10,13 +10,11 @@ A design system for Jetpack Compose on Android, built from scratch.
 
 Requires `minSdk` 26 or higher. The library is published to Maven Central:
 
-<!-- x-release-please-start-version -->
 ```kotlin
 dependencies {
     implementation("io.github.treesoftware:compose:0.1.0-alpha")
 }
 ```
-<!-- x-release-please-end -->
 
 ## Usage
 
