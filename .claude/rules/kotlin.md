@@ -13,8 +13,14 @@ A single `any`, nullish leak, or unbounded promise can crash in production what 
 - **Prefer expression bodies for single-expression functions**: Block bodies with `return` add boilerplate to one-liners; use `=` directly for expressions and `when` branches
 - **Prefer matching each scope function `let`, `apply`, `also`, `run`, `with` to its return value and receiver**: Mixing scope functions hides what a block returns.
 
-## Async Patterns
-- **Use structured concurrency (`coroutineScope` + `async`/`await`)**: One failed child cancels sibling coroutines instead of leaking work; run parallel `async` calls inside `coroutineScope` and join with `.await()`.
+## Design System
+
+- Follow the [Compose component API guidelines](https://android.googlesource.com/platform/frameworks/support/+/androidx-main/compose/docs/compose-component-api-guidelines.md).
+- Every component takes `modifier: Modifier = Modifier` as its first optional parameter.
+- Prefer `@Composable` slots over plain values when content can vary.
+- Do not use `data class` in public API: adding a property later breaks binary compatibility.
+- Do not depend on Material or on any specific app.
+- Do not prefix names with a company or product name.
 
 ## Anti-Patterns to Avoid
 - **Avoid nesting scope functions**: Nested `let` blocks bury null checks in indentation; chain safe calls (`?.`) instead.
