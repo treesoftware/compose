@@ -9,7 +9,6 @@ A single `any`, nullish leak, or unbounded promise can crash in production what 
 
 - Prefer `val` over `var`, immutable collections over mutable ones
 - Use `sealed interface` for closed domain contracts, errors and use `sealed class` for exhaustive state modeling
-- Use `data class` and `@JvmInline value class` for value types
 - **Prefer the Elvis operator (`?:`) for null safety**: Chain safe calls (`?.`) with `?`
 - **Prefer expression bodies for single-expression functions**: Block bodies with `return` add boilerplate to one-liners; use `=` directly for expressions and `when` branches
 - **Prefer matching each scope function `let`, `apply`, `also`, `run`, `with` to its return value and receiver**: Mixing scope functions hides what a block returns.
