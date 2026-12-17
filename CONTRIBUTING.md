@@ -16,7 +16,7 @@ Open an issue before starting large changes, so the design can be agreed on firs
    ./gradlew ktlintCheck verifyRoborazziDebug assemble
    ```
 
-4. Add an entry under `[Unreleased]` in [CHANGELOG.md](CHANGELOG.md).
+4. Write commit messages and the pull request title as [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/). `feat` and `fix` commits become the entries in [CHANGELOG.md](CHANGELOG.md), so do not edit that file by hand.
 5. Open a pull request describing what changed and why.
 
 ## Design tokens
@@ -28,3 +28,9 @@ A new token also has to be exposed in the matching class in `ui/src/main/kotlin/
 ## Screenshots
 
 Screenshot baselines live in `ui/screenshots/`. When a visual change is intended, regenerate them with `./gradlew recordRoborazziDebug` and commit the updated images.
+
+## Releases
+
+[release-please](https://github.com/googleapis/release-please) keeps a release pull request open with the next version and its changelog, based on the commits merged to `main`. Merging it creates the tag and the GitHub release, and publishes the library to Maven Central. A published version cannot be changed or removed.
+
+While the library is in alpha, every release increases the alpha number: `0.1.0-alpha.1`, `0.1.0-alpha.2` and so on.
