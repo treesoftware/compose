@@ -1,4 +1,4 @@
-# compose
+# Tree Compose
 
 A design system for Jetpack Compose on Android, built from scratch.
 
