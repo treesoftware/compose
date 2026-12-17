@@ -3,6 +3,7 @@ plugins {
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.ktlint)
     alias(libs.plugins.roborazzi)
+    alias(libs.plugins.maven.publish)
 }
 
 apply(from = "tokens.gradle.kts")
@@ -34,8 +35,39 @@ roborazzi {
     outputDir.set(layout.projectDirectory.dir("screenshots"))
 }
 
+mavenPublishing {
+    publishToMavenCentral()
+    signAllPublications()
+    coordinates("io.github.treesoftware", "compose", "0.1.0-alpha")
+
+    pom {
+        name.set("Tree Compose")
+        description.set("A design system for Jetpack Compose on Android.")
+        inceptionYear.set("2026")
+        url.set("https://github.com/treesoftware/compose")
+        licenses {
+            license {
+                name.set("MIT License")
+                url.set("https://opensource.org/license/mit")
+            }
+        }
+        developers {
+            developer {
+                id.set("treesoftware")
+                name.set("Tree Software")
+                url.set("https://github.com/treesoftware")
+            }
+        }
+        scm {
+            url.set("https://github.com/treesoftware/compose")
+            connection.set("scm:git:https://github.com/treesoftware/compose.git")
+            developerConnection.set("scm:git:ssh://git@github.com/treesoftware/compose.git")
+        }
+    }
+}
+
 dependencies {
-    implementation(platform(libs.androidx.compose.bom))
+    api(platform(libs.androidx.compose.bom))
     api(libs.androidx.compose.foundation)
     api(libs.androidx.compose.ui)
 
