@@ -4,7 +4,17 @@ A design system for Jetpack Compose on Android, built from scratch.
 
 `compose` is built directly on Compose `foundation` and `ui`, with no dependency on Material. It ships as a single library, `ui`, whose default look comes from the design tokens in `tokens/`.
 
-> **Status:** early development. The API will change and nothing is published to Maven Central yet.
+> **Status:** early development. The API will change between alpha versions.
+
+## Installation
+
+Requires `minSdk` 26 or higher. The library is published to Maven Central:
+
+```kotlin
+dependencies {
+    implementation("io.github.treesoftware:compose:0.1.0-alpha")
+}
+```
 
 ## Usage
 
