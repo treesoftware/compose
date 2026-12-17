@@ -8,7 +8,7 @@ plugins {
 apply(from = "tokens.gradle.kts")
 
 android {
-    namespace = "app.treesoftware.compose.ui"
+    namespace = "io.github.treesoftware.compose.ui"
     compileSdk {
         version = release(37) { minorApiLevel = 1 }
     }

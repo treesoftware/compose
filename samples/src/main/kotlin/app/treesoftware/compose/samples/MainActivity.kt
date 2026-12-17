@@ -10,11 +10,11 @@ import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import app.treesoftware.compose.ui.components.Surface
-import app.treesoftware.compose.ui.components.Text
-import app.treesoftware.compose.ui.foundations.DarkColors
-import app.treesoftware.compose.ui.foundations.LightColors
-import app.treesoftware.compose.ui.foundations.Theme
+import io.github.treesoftware.compose.ui.components.Surface
+import io.github.treesoftware.compose.ui.components.Text
+import io.github.treesoftware.compose.ui.foundations.DarkColors
+import io.github.treesoftware.compose.ui.foundations.LightColors
+import io.github.treesoftware.compose.ui.foundations.Theme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

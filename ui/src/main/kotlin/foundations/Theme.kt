@@ -1,4 +1,4 @@
-package app.treesoftware.compose.ui.foundations
+package io.github.treesoftware.compose.ui.foundations
 
 import androidx.compose.foundation.text.selection.LocalTextSelectionColors
 import androidx.compose.foundation.text.selection.TextSelectionColors

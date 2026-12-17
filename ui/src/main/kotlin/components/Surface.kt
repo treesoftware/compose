@@ -1,4 +1,4 @@
-package app.treesoftware.compose.ui.components
+package io.github.treesoftware.compose.ui.components
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -8,8 +8,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.graphics.Shape
-import app.treesoftware.compose.ui.foundations.LocalColors
-import app.treesoftware.compose.ui.foundations.LocalContentColor
+import io.github.treesoftware.compose.ui.foundations.LocalColors
+import io.github.treesoftware.compose.ui.foundations.LocalContentColor
 
 @Composable
 fun Surface(

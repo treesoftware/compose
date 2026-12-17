@@ -15,7 +15,7 @@ abstract class GenerateTokens : DefaultTask() {
         val header = """
             |// Generated from tokens/ by ./gradlew generateTokens. Do not edit.
             |
-            |package app.treesoftware.compose.ui.foundations
+            |package io.github.treesoftware.compose.ui.foundations
             |
             |import androidx.compose.ui.graphics.Color
             |import androidx.compose.ui.text.TextStyle
