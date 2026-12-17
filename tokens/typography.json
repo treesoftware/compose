@@ -1,0 +1,6 @@
+{
+  "display": { "fontWeight": 700, "fontSize": 32, "lineHeight": 40 },
+  "title": { "fontWeight": 600, "fontSize": 20, "lineHeight": 28 },
+  "body": { "fontWeight": 400, "fontSize": 16, "lineHeight": 24 },
+  "label": { "fontWeight": 500, "fontSize": 12, "lineHeight": 16 }
+}

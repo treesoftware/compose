@@ -8,5 +8,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
-- `foundations`: `Colors`, `Typography`, `Spacing`, `LocalContentColor` and `Theme`.
+- `foundations`: `Colors`, `LightColors`, `DarkColors`, `Typography`, `Spacing`, `LocalContentColor` and `Theme`.
 - `components`: `Text` and `Surface`.
+- Design tokens in `tokens/` as the source of truth for colors, typography and spacing.

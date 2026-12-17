@@ -4,13 +4,18 @@ import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.ProvidableCompositionLocal
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.unit.Dp
-import androidx.compose.ui.unit.dp
 
 val LocalSpacing: ProvidableCompositionLocal<Spacing> =
     staticCompositionLocalOf { Spacing() }
 
 @Immutable
-class Spacing(val xs: Dp = 4.dp, val sm: Dp = 8.dp, val md: Dp = 16.dp, val lg: Dp = 24.dp, val xl: Dp = 32.dp) {
+class Spacing(
+    val xs: Dp = SpacingTokens.Xs,
+    val sm: Dp = SpacingTokens.Sm,
+    val md: Dp = SpacingTokens.Md,
+    val lg: Dp = SpacingTokens.Lg,
+    val xl: Dp = SpacingTokens.Xl
+) {
     override fun equals(other: Any?): Boolean {
         if (this === other) return true
         if (other !is Spacing) return false

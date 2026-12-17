@@ -5,6 +5,8 @@ plugins {
     alias(libs.plugins.roborazzi)
 }
 
+apply(from = "tokens.gradle.kts")
+
 android {
     namespace = "app.treesoftware.compose.ui"
     compileSdk {
