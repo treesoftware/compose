@@ -10,4 +10,3 @@
 
 - [ ] `./gradlew ktlintCheck verifyRoborazziDebug assemble` passes
 - [ ] Screenshot baselines updated for visual changes
-- [ ] `CHANGELOG.md` updated under `[Unreleased]`
