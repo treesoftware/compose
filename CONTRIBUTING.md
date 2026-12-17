@@ -28,3 +28,13 @@ A new token also has to be exposed in the matching class in `ui/src/main/kotlin/
 ## Screenshots
 
 Screenshot baselines live in `ui/screenshots/`. When a visual change is intended, regenerate them with `./gradlew recordRoborazziDebug` and commit the updated images.
+
+## Releases
+
+For maintainers:
+
+1. Open a pull request that sets the new version in `ui/build.gradle.kts` and `README.md`, and moves the `[Unreleased]` entries in `CHANGELOG.md` to that version, including the links at the end.
+2. Merge it into `main`.
+3. Create a GitHub release from `main` with a new tag, such as `v0.1.0-alpha.1`, and the changelog entries as its notes. Mark alpha versions as a pre-release.
+
+Publishing the GitHub release publishes the library to Maven Central. A published version cannot be changed or removed.
