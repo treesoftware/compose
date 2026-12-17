@@ -11,7 +11,7 @@ import app.treesoftware.compose.ui.foundations.LocalContentColor
 import app.treesoftware.compose.ui.foundations.LocalTypography
 
 @Composable
-public fun Text(
+fun Text(
     text: String,
     modifier: Modifier = Modifier,
     style: TextStyle = LocalTypography.current.body,

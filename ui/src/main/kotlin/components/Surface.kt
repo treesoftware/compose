@@ -12,7 +12,7 @@ import app.treesoftware.compose.ui.foundations.LocalColors
 import app.treesoftware.compose.ui.foundations.LocalContentColor
 
 @Composable
-public fun Surface(
+fun Surface(
     modifier: Modifier = Modifier,
     color: Color = LocalColors.current.background,
     contentColor: Color = LocalColors.current.onBackground,

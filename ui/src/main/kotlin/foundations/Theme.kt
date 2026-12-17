@@ -10,7 +10,7 @@ import androidx.compose.runtime.remember
 private const val SELECTION_BACKGROUND_ALPHA = 0.4f
 
 @Composable
-public fun Theme(
+fun Theme(
     colors: Colors,
     typography: Typography = Typography(),
     spacing: Spacing = Spacing(),
@@ -35,16 +35,16 @@ public fun Theme(
     )
 }
 
-public object Theme {
-    public val colors: Colors
+object Theme {
+    val colors: Colors
         @Composable @ReadOnlyComposable
         get() = LocalColors.current
 
-    public val typography: Typography
+    val typography: Typography
         @Composable @ReadOnlyComposable
         get() = LocalTypography.current
 
-    public val spacing: Spacing
+    val spacing: Spacing
         @Composable @ReadOnlyComposable
         get() = LocalSpacing.current
 }

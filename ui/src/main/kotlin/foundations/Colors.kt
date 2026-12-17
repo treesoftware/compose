@@ -5,20 +5,20 @@ import androidx.compose.runtime.ProvidableCompositionLocal
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 
-public val LocalColors: ProvidableCompositionLocal<Colors> =
+val LocalColors: ProvidableCompositionLocal<Colors> =
     staticCompositionLocalOf { error("Colors not provided: wrap the content in Theme") }
 
 @Immutable
-public class Colors(
-    public val primary: Color,
-    public val onPrimary: Color,
-    public val background: Color,
-    public val onBackground: Color,
-    public val surface: Color,
-    public val onSurface: Color,
-    public val border: Color,
-    public val error: Color,
-    public val onError: Color
+class Colors(
+    val primary: Color,
+    val onPrimary: Color,
+    val background: Color,
+    val onBackground: Color,
+    val surface: Color,
+    val onSurface: Color,
+    val border: Color,
+    val error: Color,
+    val onError: Color
 ) {
     override fun equals(other: Any?): Boolean {
         if (this === other) return true

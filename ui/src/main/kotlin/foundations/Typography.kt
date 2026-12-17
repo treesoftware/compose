@@ -8,30 +8,30 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
-public val LocalTypography: ProvidableCompositionLocal<Typography> =
+val LocalTypography: ProvidableCompositionLocal<Typography> =
     staticCompositionLocalOf { Typography() }
 
 @Immutable
-public class Typography(
-    public val display: TextStyle = TextStyle(
+class Typography(
+    val display: TextStyle = TextStyle(
         fontFamily = FontFamily.Default,
         fontWeight = FontWeight.Bold,
         fontSize = 32.sp,
         lineHeight = 40.sp
     ),
-    public val title: TextStyle = TextStyle(
+    val title: TextStyle = TextStyle(
         fontFamily = FontFamily.Default,
         fontWeight = FontWeight.SemiBold,
         fontSize = 20.sp,
         lineHeight = 28.sp
     ),
-    public val body: TextStyle = TextStyle(
+    val body: TextStyle = TextStyle(
         fontFamily = FontFamily.Default,
         fontWeight = FontWeight.Normal,
         fontSize = 16.sp,
         lineHeight = 24.sp
     ),
-    public val label: TextStyle = TextStyle(
+    val label: TextStyle = TextStyle(
         fontFamily = FontFamily.Default,
         fontWeight = FontWeight.Medium,
         fontSize = 12.sp,

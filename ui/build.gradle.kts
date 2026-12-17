@@ -24,10 +24,6 @@ android {
     }
 }
 
-kotlin {
-    explicitApi()
-}
-
 ktlint {
     version.set(libs.versions.ktlint)
 }
