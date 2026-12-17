@@ -1,5 +1,4 @@
 pluginManagement {
-    includeBuild("conventions")
     repositories {
         google()
         mavenCentral()
@@ -23,6 +22,5 @@ enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 rootProject.name = "compose"
 
-include(":foundations")
-include(":components")
+include(":ui")
 include(":samples")

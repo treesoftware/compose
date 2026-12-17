@@ -32,4 +32,4 @@ Open an issue before starting large changes, so the design can be agreed on firs
 
 ## Screenshots
 
-Screenshot baselines live in `components/screenshots/`. When a visual change is intended, regenerate them with `./gradlew recordRoborazziDebug` and commit the updated images.
+Screenshot baselines live in `ui/screenshots/`. When a visual change is intended, regenerate them with `./gradlew recordRoborazziDebug` and commit the updated images.

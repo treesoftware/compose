@@ -1,12 +1,12 @@
-package app.treesoftware.compose.components
+package app.treesoftware.compose.ui.components
 
 import androidx.compose.foundation.layout.padding
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import app.treesoftware.compose.foundations.Colors
-import app.treesoftware.compose.foundations.Theme
+import app.treesoftware.compose.ui.foundations.Colors
+import app.treesoftware.compose.ui.foundations.Theme
 import com.github.takahirom.roborazzi.captureRoboImage
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -17,7 +17,7 @@ import org.robolectric.annotation.GraphicsMode
 class SurfaceScreenshotTest {
     @Test
     fun textOnSurface() {
-        captureRoboImage {
+        captureRoboImage("screenshots/textOnSurface.png") {
             Theme(colors = TestColors) {
                 Surface {
                     Text(text = "Hello, compose", modifier = Modifier.padding(16.dp))

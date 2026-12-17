@@ -1,4 +1,4 @@
-package app.treesoftware.compose.components
+package app.treesoftware.compose.ui.components
 
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable
@@ -7,8 +7,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.takeOrElse
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextOverflow
-import app.treesoftware.compose.foundations.LocalContentColor
-import app.treesoftware.compose.foundations.LocalTypography
+import app.treesoftware.compose.ui.foundations.LocalContentColor
+import app.treesoftware.compose.ui.foundations.LocalTypography
 
 @Composable
 public fun Text(

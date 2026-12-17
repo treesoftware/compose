@@ -1,4 +1,4 @@
-package app.treesoftware.compose.foundations
+package app.treesoftware.compose.ui.foundations
 
 import androidx.compose.runtime.ProvidableCompositionLocal
 import androidx.compose.runtime.staticCompositionLocalOf

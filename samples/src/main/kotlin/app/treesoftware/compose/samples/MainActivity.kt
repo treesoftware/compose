@@ -10,9 +10,9 @@ import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import app.treesoftware.compose.components.Surface
-import app.treesoftware.compose.components.Text
-import app.treesoftware.compose.foundations.Theme
+import app.treesoftware.compose.ui.components.Surface
+import app.treesoftware.compose.ui.components.Text
+import app.treesoftware.compose.ui.foundations.Theme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

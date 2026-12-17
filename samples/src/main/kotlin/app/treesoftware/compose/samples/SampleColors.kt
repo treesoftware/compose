@@ -1,7 +1,7 @@
 package app.treesoftware.compose.samples
 
 import androidx.compose.ui.graphics.Color
-import app.treesoftware.compose.foundations.Colors
+import app.treesoftware.compose.ui.foundations.Colors
 
 internal val LightColors = Colors(
     primary = Color(0xFF2E7D32),

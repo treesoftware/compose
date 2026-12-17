@@ -2,10 +2,7 @@
 
 A design system for Jetpack Compose on Android, built from scratch.
 
-`compose` is built directly on Compose `foundation` and `ui`, with no dependency on Material. It is split into two libraries:
-
-- **foundations**: colors, typography, spacing and the `Theme` that provides them.
-- **components**: UI components that take their look from the foundations.
+`compose` is built directly on Compose `foundation` and `ui`, with no dependency on Material. It ships as a single library, `ui`.
 
 > **Status:** early development. The API will change and nothing is published to Maven Central yet.
 
@@ -25,10 +22,10 @@ Read the current theme values anywhere inside it with `Theme.colors`, `Theme.typ
 
 | Directory | Contents |
 |---|---|
-| `foundations/` | Published library: colors, typography, spacing and `Theme`. |
-| `components/` | Published library: components built on the foundations. |
+| `ui/` | Published library. |
+| `ui/src/main/kotlin/components/` | UI components. |
+| `ui/src/main/kotlin/foundations/` | `Theme`, `Colors`, `Typography` and `Spacing`. |
 | `samples/` | Android app showing the components. Not published. |
-| `conventions/` | Gradle convention plugins shared by every module. |
 
 ## Development
 

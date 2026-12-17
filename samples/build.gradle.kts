@@ -1,20 +1,38 @@
 plugins {
-    alias(libs.plugins.compose.android.application)
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.ktlint)
 }
 
 android {
     namespace = "app.treesoftware.compose.samples"
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     defaultConfig {
         applicationId = "app.treesoftware.compose.samples"
+        minSdk = 26
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0"
     }
+
+    buildFeatures {
+        compose = true
+    }
+}
+
+ktlint {
+    version.set(libs.versions.ktlint)
 }
 
 dependencies {
-    implementation(projects.components)
+    implementation(projects.ui)
+    implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.ui.tooling.preview)
     debugImplementation(libs.androidx.compose.ui.tooling)
+
+    ktlintRuleset(libs.compose.rules.ktlint)
 }
