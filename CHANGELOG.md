@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Fixed
 
 - The library now targets Kotlin 2.2 (API, language and `kotlin-stdlib`), so projects on Android Studio's default Kotlin version can use it ([#11](https://github.com/treesoftware/compose/issues/11)).
+- The library now depends on Compose 1.11.0 (BOM 2026.04.01) instead of the 2026.12.00 BOM, so it no longer upgrades the consumer's Compose version ([#12](https://github.com/treesoftware/compose/issues/12)).
 
 ## [0.1.0-alpha] - 2026-12-17
 
