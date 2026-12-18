@@ -1,10 +1,10 @@
 [versions]
 agp = "9.5.3"
 kotlin = "2.4.20"
-# Lowest Compose version the published library requires (BOM 2026.04.01).
+# Lowest Compose version the published library requires (BOM 2026.09.00).
 # Consumers resolve to the highest version in their graph, so raising this
 # forces an upgrade on them: only do it deliberately and note it in the changelog.
-compose = "1.11.0"
+compose = "1.12.1"
 # Used by samples only. Never published, so it does not affect consumers.
 composeBom = "2026.12.00"
 activityCompose = "1.13.0"
