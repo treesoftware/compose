@@ -1,5 +1,3 @@
-import org.jetbrains.kotlin.gradle.dsl.KotlinVersion
-
 plugins {
     alias(libs.plugins.android.library)
     alias(libs.plugins.kotlin.compose)
@@ -12,8 +10,6 @@ apply(from = "tokens.gradle.kts")
 
 android {
     namespace = "io.github.treesoftware.compose.ui"
-    // Keep at the default Android Studio template level: AAR metadata makes
-    // consumers compile with at least this SDK.
     compileSdk {
         version = release(37)
     }
@@ -28,14 +24,6 @@ android {
 
     testOptions {
         unitTests.isIncludeAndroidResources = true
-    }
-}
-
-kotlin {
-    coreLibrariesVersion = "2.2.0"
-    compilerOptions {
-        apiVersion.set(KotlinVersion.KOTLIN_2_2)
-        languageVersion.set(KotlinVersion.KOTLIN_2_2)
     }
 }
 
