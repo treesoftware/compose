@@ -36,7 +36,7 @@ roborazzi {
 mavenPublishing {
     publishToMavenCentral()
     signAllPublications()
-    coordinates("io.github.treesoftware", "compose", "0.1.0-alpha")
+    coordinates("io.github.treesoftware", "compose", "0.1.1-alpha")
 
     pom {
         name.set("Tree Compose")
