@@ -12,8 +12,10 @@ apply(from = "tokens.gradle.kts")
 
 android {
     namespace = "io.github.treesoftware.compose.ui"
+    // Keep at the default Android Studio template level: AAR metadata makes
+    // consumers compile with at least this SDK.
     compileSdk {
-        version = release(37) { minorApiLevel = 1 }
+        version = release(37)
     }
 
     defaultConfig {
