@@ -1,4 +1,4 @@
-// Generated from tokens/ by ./gradlew generateTokens. Do not edit.
+// Generated from tokens/ by scripts/generate_tokens.py. Do not edit.
 
 package io.github.treesoftware.compose.ui.foundations
 

@@ -1,5 +1,3 @@
-import org.jetbrains.kotlin.gradle.dsl.KotlinVersion
-
 plugins {
     alias(libs.plugins.android.library)
     alias(libs.plugins.kotlin.compose)
@@ -8,12 +6,10 @@ plugins {
     alias(libs.plugins.maven.publish)
 }
 
-apply(from = "tokens.gradle.kts")
-
 android {
     namespace = "io.github.treesoftware.compose.ui"
     compileSdk {
-        version = release(37) { minorApiLevel = 1 }
+        version = release(37)
     }
 
     defaultConfig {
@@ -26,14 +22,6 @@ android {
 
     testOptions {
         unitTests.isIncludeAndroidResources = true
-    }
-}
-
-kotlin {
-    coreLibrariesVersion = "2.2.0"
-    compilerOptions {
-        apiVersion.set(KotlinVersion.KOTLIN_2_2)
-        languageVersion.set(KotlinVersion.KOTLIN_2_2)
     }
 }
 
@@ -77,11 +65,9 @@ mavenPublishing {
 }
 
 dependencies {
-    api(platform(libs.androidx.compose.bom))
     api(libs.androidx.compose.foundation)
     api(libs.androidx.compose.ui)
 
-    testImplementation(platform(libs.androidx.compose.bom))
     testImplementation(libs.junit)
     testImplementation(libs.robolectric)
     testImplementation(libs.androidx.test.junit)
