@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.1.1-alpha] - 2026-12-17
+
 ### Fixed
 
 - The library now depends on Compose 1.12.1 (BOM 2026.09.00) instead of the 2026.12.00 BOM, so it no longer upgrades the consumer's Compose version ([#12](https://github.com/treesoftware/compose/issues/12)).
@@ -19,5 +21,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - `components`: `Text` and `Surface`.
 - Design tokens in `tokens/` as the source of truth for colors, typography and spacing.
 
-[Unreleased]: https://github.com/treesoftware/compose/compare/v0.1.0-alpha...HEAD
+[Unreleased]: https://github.com/treesoftware/compose/compare/v0.1.1-alpha...HEAD
+[0.1.1-alpha]: https://github.com/treesoftware/compose/compare/v0.1.0-alpha...v0.1.1-alpha
 [0.1.0-alpha]: https://github.com/treesoftware/compose/releases/tag/v0.1.0-alpha

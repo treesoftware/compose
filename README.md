@@ -12,7 +12,7 @@ Requires `minSdk` 26 or higher. The library is published to Maven Central:
 
 ```kotlin
 dependencies {
-    implementation("io.github.treesoftware:compose:0.1.0-alpha")
+    implementation("io.github.treesoftware:compose:0.1.1-alpha")
 }
 ```
 
