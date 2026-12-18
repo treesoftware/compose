@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Fixed
+
+- The library now targets Kotlin 2.2 (API, language and `kotlin-stdlib`), so projects on Android Studio's default Kotlin version can use it ([#11](https://github.com/treesoftware/compose/issues/11)).
+
 ## [0.1.0-alpha] - 2026-12-17
 
 ### Added
