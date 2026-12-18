@@ -43,12 +43,12 @@ Read the current theme values anywhere inside it with `Theme.colors`, `Theme.typ
 Requires JDK 21 and the Android SDK.
 
 ```sh
-./gradlew assemble               # build everything
-./gradlew generateTokens         # regenerate the Kotlin tokens from tokens/
-./gradlew ktlintCheck            # lint
-./gradlew ktlintFormat           # format
-./gradlew verifyRoborazziDebug   # compare screenshots against the baselines
-./gradlew recordRoborazziDebug   # update the screenshot baselines
+./gradlew assemble                  # build everything
+python3 scripts/generate_tokens.py  # regenerate the Kotlin tokens from tokens/
+./gradlew ktlintCheck               # lint
+./gradlew ktlintFormat              # format
+./gradlew verifyRoborazziDebug      # compare screenshots against the baselines
+./gradlew recordRoborazziDebug      # update the screenshot baselines
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.

@@ -6,8 +6,6 @@ plugins {
     alias(libs.plugins.maven.publish)
 }
 
-apply(from = "tokens.gradle.kts")
-
 android {
     namespace = "io.github.treesoftware.compose.ui"
     compileSdk {

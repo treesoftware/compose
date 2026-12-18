@@ -21,7 +21,7 @@ Open an issue before starting large changes, so the design can be agreed on firs
 
 ## Design tokens
 
-The JSON files in `tokens/` are the source of truth for colors, typography and spacing. To change a value, edit the JSON, run `./gradlew generateTokens` and commit the updated `ui/src/main/kotlin/foundations/Tokens.kt`. Never edit that file by hand: the next run overwrites it.
+The JSON files in `tokens/` are the source of truth for colors, typography and spacing. To change a value, edit the JSON, run `python3 scripts/generate_tokens.py` and commit the updated `ui/src/main/kotlin/foundations/Tokens.kt`. Never edit that file by hand: the next run overwrites it.
 
 A new token also has to be exposed in the matching class in `ui/src/main/kotlin/foundations/`.
 
