@@ -1,6 +1,6 @@
 [versions]
 agp = "9.5.3"
-kotlin = "2.2.21"
+kotlin = "2.4.20"
 # Lowest Compose version the published library requires (BOM 2026.04.01).
 # Consumers resolve to the highest version in their graph, so raising this
 # forces an upgrade on them: only do it deliberately and note it in the changelog.
