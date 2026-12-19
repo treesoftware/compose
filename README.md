@@ -35,7 +35,7 @@ Read the current theme values anywhere inside it with `Theme.colors`, `Theme.typ
 | `tokens/` | Design tokens in JSON: the source of truth for colors, typography and spacing. |
 | `ui/` | Published library. |
 | `ui/src/main/kotlin/components/` | UI components. |
-| `ui/src/main/kotlin/foundations/` | `Theme`, `Colors`, `Typography`, `Spacing` and `Tokens.kt`, generated from `tokens/`. |
+| `ui/src/main/kotlin/foundations/` | `Theme`, `Colors`, `Reliefs`, `Typography`, `Spacing`, `Borders`, `Shapes`, `Sizes` and `Tokens.kt`, generated from `tokens/`. |
 | `samples/` | Android app showing the components. Not published. |
 
 ## Development

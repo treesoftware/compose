@@ -12,7 +12,7 @@ trim_trailing_whitespace = true
 max_line_length = 120
 ktlint_code_style = android_studio
 ktlint_function_naming_ignore_when_annotated_with = Composable
-compose_allowed_composition_locals = LocalColors,LocalContentColor,LocalSpacing,LocalTypography
+compose_allowed_composition_locals = LocalBorders,LocalColors,LocalContentColor,LocalReliefs,LocalShapes,LocalSizes,LocalSpacing,LocalTextStyle,LocalTypography
 
 [*.{xml,json,yml,yaml}]
 indent_size = 2

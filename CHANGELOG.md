@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- `foundations`: `Reliefs` with `LightReliefs` and `DarkReliefs`, `Borders`, `Shapes`, `Sizes` and `LocalTextStyle`, all provided by `Theme`.
+- `Colors`: `canvas`, `card`, `surfacePressed`, `borderStrong`, `textMuted`, `textDisabled`, `primaryPressed`, `primarySubtle`, `primaryText`, `focusRing`, `errorPressed`, `errorText`, `errorSubtle`, `warningText` and `warningSubtle`.
+- `Typography.heading`, `Typography.caption` and `Spacing.xxl`.
+- Design tokens for borders, radius, sizes and shadows in `tokens/`.
+
+### Changed
+
+- **Breaking:** the `Colors` constructor takes the new colors as required parameters, so custom `Colors` instances must pass them.
+- **Breaking:** `Spacing.md`, `lg` and `xl` are now 12, 16 and 24 dp instead of 16, 24 and 32 dp.
+- `LightColors` and `DarkColors` use the new Tree palette.
+
 ## [0.1.1-alpha] - 2026-12-17
 
 ### Fixed
