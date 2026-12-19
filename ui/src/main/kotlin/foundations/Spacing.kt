@@ -14,12 +14,18 @@ class Spacing(
     val sm: Dp = SpacingTokens.Sm,
     val md: Dp = SpacingTokens.Md,
     val lg: Dp = SpacingTokens.Lg,
-    val xl: Dp = SpacingTokens.Xl
+    val xl: Dp = SpacingTokens.Xl,
+    val xxl: Dp = SpacingTokens.Xxl
 ) {
     override fun equals(other: Any?): Boolean {
         if (this === other) return true
         if (other !is Spacing) return false
-        return xs == other.xs && sm == other.sm && md == other.md && lg == other.lg && xl == other.xl
+        return xs == other.xs &&
+            sm == other.sm &&
+            md == other.md &&
+            lg == other.lg &&
+            xl == other.xl &&
+            xxl == other.xxl
     }
 
     override fun hashCode(): Int {
@@ -28,6 +34,7 @@ class Spacing(
         result = 31 * result + md.hashCode()
         result = 31 * result + lg.hashCode()
         result = 31 * result + xl.hashCode()
+        result = 31 * result + xxl.hashCode()
         return result
     }
 }

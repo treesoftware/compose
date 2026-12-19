@@ -8,13 +8,13 @@ import androidx.compose.ui.graphics.takeOrElse
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextOverflow
 import io.github.treesoftware.compose.ui.foundations.LocalContentColor
-import io.github.treesoftware.compose.ui.foundations.LocalTypography
+import io.github.treesoftware.compose.ui.foundations.LocalTextStyle
 
 @Composable
 fun Text(
     text: String,
     modifier: Modifier = Modifier,
-    style: TextStyle = LocalTypography.current.body,
+    style: TextStyle = LocalTextStyle.current,
     color: Color = Color.Unspecified,
     maxLines: Int = Int.MAX_VALUE,
     overflow: TextOverflow = TextOverflow.Clip

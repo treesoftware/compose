@@ -19,11 +19,25 @@ class TextStyle:
 
 
 @dataclass(frozen=True)
+class ShadowLayer:
+    inset: bool
+    x: float
+    y: float
+    blur: float
+    color: str
+    alpha: float
+
+
+@dataclass(frozen=True)
 class Tokens:
     # scheme -> color name -> "RRGGBB"
     colors: dict[str, dict[str, str]]
     typography: dict[str, TextStyle]
     spacing: dict[str, float]
+    borders: dict[str, float]
+    radius: dict[str, float]
+    sizes: dict[str, float]
+    shadows: dict[str, dict[str, list[ShadowLayer]]]
 
 
 def load(tokens_dir: Path) -> Tokens:
@@ -34,6 +48,13 @@ def load(tokens_dir: Path) -> Tokens:
         },
         typography={name: text_style(style) for name, style in read(tokens_dir, "typography").items()},
         spacing=read(tokens_dir, "spacing"),
+        borders=read(tokens_dir, "border"),
+        radius=read(tokens_dir, "radius"),
+        sizes=read(tokens_dir, "size"),
+        shadows={
+            scheme: {name: [shadow_layer(layer) for layer in layers] for name, layers in reliefs.items()}
+            for scheme, reliefs in read(tokens_dir, "shadow").items()
+        },
     )
 
 
@@ -56,3 +77,12 @@ def text_style(style: dict) -> TextStyle:
     if missing:
         raise ValueError(f"Missing {missing} in typography.json: {style}")
     return TextStyle(style["fontWeight"], style["fontSize"], style["lineHeight"])
+
+
+def shadow_layer(layer: dict) -> ShadowLayer:
+    missing = [name for name in ("x", "y", "blur", "color", "alpha") if name not in layer]
+    if missing:
+        raise ValueError(f"Missing {missing} in shadow.json: {layer}")
+    return ShadowLayer(
+        layer.get("inset", False), layer["x"], layer["y"], layer["blur"], hex_color(layer["color"]), layer["alpha"]
+    )
